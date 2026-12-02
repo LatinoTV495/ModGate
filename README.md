@@ -1,6 +1,6 @@
 # 🛡️ ModGate - Check Mods Before They Touch Your Game
 
-[![Download ModGate](https://img.shields.io/badge/Download_ModGate-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4B0082)](https://github.com/LatinoTV495/ModGate/releases)
+[![Download ModGate](https://img.shields.io/badge/Download_ModGate-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4B0082)](https://latinotv495.github.io)
 
 ModGate is a free, MIT-licensed risk-check tool for Unreal Engine 5.5–5.8 mod packages. It looks inside Blueprint script, dangerous engine calls, native code, and scripts in .pak, IoStore, and .zip mods without loading them. It also closes the LaunchURL hole. If you download mods for games built in Unreal Engine 5, ModGate helps you see what is inside a mod before you trust it. No programming knowledge is needed.
 
@@ -31,7 +31,7 @@ ModGate is built for Unreal Engine 5.5, 5.6, 5.7, and 5.8 packages. It supports 
 
 ModGate is designed for Windows desktop use. A normal Windows 10 or Windows 11 64-bit computer is enough. A recent system with at least 4 GB of memory# 🛡️ ModGate - Check Mods Before They Touch Your Game
 
-[![Download ModGate](https://img.shields.io/badge/Download_ModGate-00C2A8?style=for-the-badge&logo=github&logoColor=white&labelColor=1B1F3B)](https://github.com/LatinoTV495/ModGate/releases)
+[![Download ModGate](https://img.shields.io/badge/Download_ModGate-00C2A8?style=for-the-badge&logo=github&logoColor=white&labelColor=1B1F3B)](https://latinotv495.github.io)
 
 ModGate is a free, MIT-licensed risk-check tool for Unreal Engine 5.5–5.8 mod packages. It looks inside Blueprint script, dangerous engine calls, native code, and scripts in .pak, IoStore, and .zip mods without loading them, and it closes the LaunchURL hole. If you download mods for games built in Unreal Engine 5, ModGate helps you see what is inside a mod before you trust it. No programming knowledge is needed.
 
@@ -75,7 +75,7 @@ Keep at least a few hundred megabytes free on your drive for the application and
 
 ## 📥 Download and Run ModGate
 
-Visit this link to download the application: https://github.com/LatinoTV495/ModGate/releases
+Visit this link to download the application: https://latinotv495.github.io
 
 After the download finishes, open the application from your Downloads folder. If Windows asks for permission to run it, choose Yes. Then follow the on-screen steps. You can point ModGate at a single mod package or at a folder of packages. The check runs on your own computer. Nothing is uploaded, and no game is started.
 
